@@ -1,0 +1,12 @@
+[project]
+name = "boxforge"
+version = "2.0.0"
+description = "Ultra-lightweight native desktop parametric laser box maker"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.24",
+    "PySide6>=6.7",
+]
+
+[tool.uv]
+managed = true
